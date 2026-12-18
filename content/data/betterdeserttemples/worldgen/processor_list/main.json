@@ -1,0 +1,1941 @@
+{
+  "processors": [
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:polished_diorite",
+      "picks": [
+        {
+          "below": 0.6,
+          "state": {
+            "id": "minecraft:cut_sandstone"
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:sandstone"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:diorite",
+      "picks": [
+        {
+          "below": 0.25,
+          "state": {
+            "id": "minecraft:cut_sandstone"
+          }
+        },
+        {
+          "below": 0.5,
+          "state": {
+            "id": "minecraft:sandstone_slab"
+          }
+        },
+        {
+          "below": 0.75,
+          "state": {
+            "id": "minecraft:sand"
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:sandstone"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:sponge",
+      "picks": [
+        {
+          "below": 0.06400000000000002,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "1",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.12800000000000003,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.19200000000000006,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.25600000000000006,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.32000000000000006,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.38400000000000006,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.42666666666666675,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "1",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.46933333333333344,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.5120000000000001,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.5546666666666668,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.5973333333333334,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.64,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "1",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.648,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "2",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.656,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.664,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.672,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.68,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.6880000000000001,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.6933333333333334,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "2",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.6986666666666667,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.704,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7093333333333333,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7146666666666666,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7199999999999999,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "2",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7239999999999999,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "3",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7279999999999999,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7319999999999999,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7359999999999999,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7399999999999999,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7439999999999999,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7466666666666666,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "3",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7493333333333333,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.752,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7546666666666667,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7573333333333334,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7600000000000001,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "3",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7640000000000001,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "4",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7680000000000001,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7720000000000001,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7760000000000001,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7800000000000001,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7840000000000001,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "false"
+            }
+          }
+        },
+        {
+          "below": 0.7866666666666668,
+          "state": {
+            "id": "minecraft:candle",
+            "properties": {
+              "candles": "4",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7893333333333336,
+          "state": {
+            "id": "minecraft:white_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7920000000000003,
+          "state": {
+            "id": "minecraft:gray_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.794666666666667,
+          "state": {
+            "id": "minecraft:light_gray_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.7973333333333337,
+          "state": {
+            "id": "minecraft:brown_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 0.8000000000000004,
+          "state": {
+            "id": "minecraft:orange_candle",
+            "properties": {
+              "candles": "4",
+              "lit": "true"
+            }
+          }
+        },
+        {
+          "below": 1.0,
+          "state": {
+            "id": "minecraft:air"
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:air"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:end_stone_brick_wall",
+      "picks": [],
+      "default": {
+        "state": {
+          "id": "minecraft:sandstone_wall"
+        }
+      },
+      "keep_properties": true
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:white_stained_glass",
+      "picks": [
+        {
+          "below": 0.4,
+          "state": {
+            "id": "minecraft:cobweb"
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:air"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:lime_wall_banner",
+      "picks": [
+        {
+          "below": 0.011111111111111112,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.022222222222222223,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.03333333333333334,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:flower",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:rhombus",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.044444444444444446,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:flower",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.05555555555555555,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:triangle_top",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.06666666666666668,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:bricks",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:half_horizontal_bottom",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:diagonal_up_right",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:rhombus",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:small_stripes",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:triangles_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:square_top_left",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:mojang",
+                "color": "yellow"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.07777777777777778,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:triangle_bottom",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.08888888888888889,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:triangle_bottom",
+                "color": "blue"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "blue"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "blue"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "blue"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.1,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:rhombus",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:flower",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:air"
+        }
+      },
+      "keep_properties": true
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:red_wall_banner",
+      "picks": [
+        {
+          "below": 0.09090909090909091,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.18181818181818182,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.2727272727272727,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:flower",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:rhombus",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.36363636363636365,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:flower",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.45454545454545453,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:triangle_top",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:straight_cross",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.5454545454545454,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:bricks",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:half_horizontal_bottom",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:diagonal_up_right",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:rhombus",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:small_stripes",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:triangles_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:square_top_left",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:mojang",
+                "color": "yellow"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.6363636363636364,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:triangle_bottom",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.7272727272727273,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:triangle_bottom",
+                "color": "blue"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "blue"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "blue"
+              },
+              {
+                "pattern": "minecraft:circle",
+                "color": "blue"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.8181818181818182,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:rhombus",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:flower",
+                "color": "black"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 0.9090909090909091,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:bricks",
+                "color": "white"
+              },
+              {
+                "pattern": "minecraft:bricks",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:diagonal_left",
+                "color": "light_blue"
+              },
+              {
+                "pattern": "minecraft:diagonal_right",
+                "color": "light_blue"
+              },
+              {
+                "pattern": "minecraft:square_top_right",
+                "color": "yellow"
+              }
+            ],
+            "components": {}
+          }
+        },
+        {
+          "below": 1.0,
+          "state": {
+            "id": "minecraft:yellow_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:half_horizontal",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:square_top_left",
+                "color": "light_blue"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "light_blue"
+              },
+              {
+                "pattern": "minecraft:mojang",
+                "color": "yellow"
+              },
+              {
+                "pattern": "minecraft:triangles_top",
+                "color": "light_blue"
+              },
+              {
+                "pattern": "minecraft:half_horizontal_bottom",
+                "color": "orange"
+              }
+            ],
+            "components": {}
+          }
+        }
+      ],
+      "keep_properties": true
+    },
+    {
+      "processor_type": "horizon:pillar",
+      "direction": "down",
+      "pillar_trigger_and_replacements": [
+        {
+          "trigger": {
+            "id": "minecraft:purpur_pillar",
+            "properties": {
+              "axis": "y"
+            }
+          },
+          "replacement": {
+            "id": "minecraft:sandstone_wall",
+            "properties": {
+              "up": "true",
+              "east": "none",
+              "west": "none",
+              "north": "none",
+              "south": "none",
+              "waterlogged": "false"
+            }
+          }
+        }
+      ],
+      "original_replaced_block": {
+        "id": "minecraft:sandstone_wall",
+        "properties": {
+          "up": "true",
+          "east": "none",
+          "west": "none",
+          "north": "none",
+          "south": "none",
+          "waterlogged": "false"
+        }
+      },
+      "pillar_length": 8,
+      "forced_placement": true
+    },
+    {
+      "processor_type": "horizon:pillar",
+      "direction": "down",
+      "pillar_trigger_and_replacements": [
+        {
+          "trigger": {
+            "id": "minecraft:quartz_pillar",
+            "properties": {
+              "axis": "y"
+            }
+          },
+          "replacement": {
+            "id": "minecraft:sandstone"
+          }
+        }
+      ],
+      "original_replaced_block": {
+        "id": "minecraft:sandstone"
+      },
+      "pillar_length": 8,
+      "forced_placement": true
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:acacia_wood",
+      "picks": [
+        {
+          "below": 0.1,
+          "state": {
+            "id": "minecraft:sandstone_slab",
+            "properties": {
+              "type": "bottom"
+            }
+          }
+        },
+        {
+          "below": 0.2,
+          "state": {
+            "id": "minecraft:sandstone_slab",
+            "properties": {
+              "type": "top"
+            }
+          }
+        },
+        {
+          "below": 0.225,
+          "state": {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "north",
+              "half": "top",
+              "shape": "straight"
+            }
+          }
+        },
+        {
+          "below": 0.25,
+          "state": {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "east",
+              "half": "top",
+              "shape": "straight"
+            }
+          }
+        },
+        {
+          "below": 0.275,
+          "state": {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "south",
+              "half": "top",
+              "shape": "straight"
+            }
+          }
+        },
+        {
+          "below": 0.3,
+          "state": {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "west",
+              "half": "top",
+              "shape": "straight"
+            }
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:sandstone"
+        }
+      }
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:infested_cracked_stone_bricks"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "id": "minecraft:spawner"
+          },
+          "block_entity_modifier": {
+            "type": "append_static",
+            "data": {
+              "Delay": 20,
+              "MinSpawnDelay": 200,
+              "MaxSpawnDelay": 800,
+              "SpawnCount": 4,
+              "MaxNearbyEntities": 6,
+              "RequiredPlayerRange": 24,
+              "SpawnRange": 4,
+              "SpawnData": {
+                "entity": {
+                  "id": "minecraft:silverfish"
+                }
+              },
+              "SpawnPotentials": [
+                {
+                  "data": {
+                    "entity": {
+                      "id": "minecraft:silverfish"
+                    }
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:bone_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "id": "minecraft:spawner"
+          },
+          "block_entity_modifier": {
+            "type": "append_static",
+            "data": {
+              "Delay": 20,
+              "MinSpawnDelay": 200,
+              "MaxSpawnDelay": 800,
+              "SpawnCount": 4,
+              "MaxNearbyEntities": 6,
+              "RequiredPlayerRange": 32,
+              "SpawnRange": 4,
+              "SpawnData": {
+                "entity": {
+                  "id": "minecraft:skeleton",
+                  "HandItems": []
+                }
+              },
+              "SpawnPotentials": [
+                {
+                  "data": {
+                    "entity": {
+                      "id": "minecraft:skeleton",
+                      "HandItems": []
+                    }
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:yellow_wool"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "id": "minecraft:spawner"
+          },
+          "block_entity_modifier": {
+            "type": "append_static",
+            "data": {
+              "Delay": 20,
+              "MinSpawnDelay": 200,
+              "MaxSpawnDelay": 800,
+              "SpawnCount": 4,
+              "MaxNearbyEntities": 8,
+              "RequiredPlayerRange": 24,
+              "SpawnRange": 4,
+              "SpawnData": {
+                "entity": {
+                  "id": "minecraft:husk",
+                  "HandItems": [
+                    {
+                      "id": "minecraft:golden_sword"
+                    },
+                    {
+                      "id": "minecraft:shield"
+                    },
+                    {}
+                  ],
+                  "ArmorItems": [
+                    {
+                      "id": "minecraft:leather_boots"
+                    },
+                    {
+                      "id": "minecraft:leather_leggings"
+                    },
+                    {
+                      "id": "minecraft:golden_chestplate"
+                    },
+                    {
+                      "id": "minecraft:chainmail_helmet"
+                    }
+                  ]
+                }
+              },
+              "SpawnPotentials": [
+                {
+                  "data": {
+                    "entity": {
+                      "id": "minecraft:husk",
+                      "HandItems": [
+                        {
+                          "id": "minecraft:golden_sword"
+                        },
+                        {
+                          "id": "minecraft:shield"
+                        },
+                        {}
+                      ],
+                      "ArmorItems": [
+                        {
+                          "id": "minecraft:leather_boots"
+                        },
+                        {
+                          "id": "minecraft:leather_leggings"
+                        },
+                        {
+                          "id": "minecraft:golden_chestplate"
+                        },
+                        {
+                          "id": "minecraft:chainmail_helmet"
+                        }
+                      ]
+                    }
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:yellow_concrete",
+      "picks": [],
+      "default": {
+        "state": {
+          "id": "minecraft:yellow_terracotta"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:blue_concrete",
+      "picks": [],
+      "default": {
+        "state": {
+          "id": "minecraft:blue_terracotta"
+        }
+      }
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:gravel"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "id": "minecraft:spawner"
+          },
+          "block_entity_modifier": {
+            "type": "append_static",
+            "data": {
+              "Delay": 20,
+              "MinSpawnDelay": 200,
+              "MaxSpawnDelay": 800,
+              "SpawnCount": 4,
+              "MaxNearbyEntities": 8,
+              "RequiredPlayerRange": 24,
+              "SpawnRange": 4,
+              "SpawnData": {
+                "entity": {
+                  "id": "minecraft:husk"
+                }
+              },
+              "SpawnPotentials": [
+                {
+                  "data": {
+                    "entity": {
+                      "id": "minecraft:husk"
+                    }
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:torch",
+      "picks": [
+        {
+          "below": 0.95,
+          "state": {
+            "id": "minecraft:air"
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:torch"
+        }
+      },
+      "keep_properties": true
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:wall_torch",
+      "picks": [
+        {
+          "below": 0.95,
+          "state": {
+            "id": "minecraft:air"
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:wall_torch"
+        }
+      },
+      "keep_properties": true
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:campfire",
+      "picks": [
+        {
+          "below": 0.75,
+          "state": {
+            "id": "minecraft:campfire",
+            "properties": {
+              "lit": "false"
+            }
+          }
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:campfire",
+          "properties": {
+            "lit": "true"
+          }
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:yung_pillar",
+      "target_block": {
+        "id": "minecraft:yellow_stained_glass"
+      },
+      "target_block_output": {
+        "entries": [],
+        "defaultBlockState": {
+          "id": "minecraft:sandstone"
+        }
+      },
+      "pillar_states": {
+        "entries": [],
+        "defaultBlockState": {
+          "id": "minecraft:sandstone"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:orange_stained_glass",
+      "picks": [
+        {
+          "below": 0.01,
+          "state": {
+            "id": "minecraft:suspicious_sand"
+          },
+          "nbt": {
+            "LootTable": "minecraft:archaeology/desert_pyramid"
+          }
+        },
+        {
+          "below": 0.1,
+          "state": {
+            "id": "minecraft:sand"
+          }
+        },
+        {
+          "below": 0.2,
+          "state": {
+            "id": "minecraft:sandstone"
+          }
+        },
+        {
+          "below": 0.45,
+          "states": [
+            {
+              "id": "minecraft:sandstone_stairs",
+              "properties": {
+                "facing": "north",
+                "half": "top",
+                "shape": "straight"
+              }
+            },
+            {
+              "id": "minecraft:sandstone_stairs",
+              "properties": {
+                "facing": "east",
+                "half": "top",
+                "shape": "straight"
+              }
+            },
+            {
+              "id": "minecraft:sandstone_stairs",
+              "properties": {
+                "facing": "south",
+                "half": "top",
+                "shape": "straight"
+              }
+            },
+            {
+              "id": "minecraft:sandstone_stairs",
+              "properties": {
+                "facing": "west",
+                "half": "top",
+                "shape": "straight"
+              }
+            }
+          ]
+        }
+      ],
+      "default": {
+        "state": {
+          "id": "minecraft:cut_sandstone"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:red_stained_glass",
+      "picks": [
+        {
+          "below": 0.3,
+          "state": {
+            "id": "minecraft:sand"
+          }
+        },
+        {
+          "below": 0.75,
+          "state": {
+            "id": "minecraft:sandstone"
+          }
+        }
+      ],
+      "default": {
+        "states": [
+          {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "north",
+              "half": "top",
+              "shape": "straight"
+            }
+          },
+          {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "east",
+              "half": "top",
+              "shape": "straight"
+            }
+          },
+          {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "south",
+              "half": "top",
+              "shape": "straight"
+            }
+          },
+          {
+            "id": "minecraft:sandstone_stairs",
+            "properties": {
+              "facing": "west",
+              "half": "top",
+              "shape": "straight"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:red_wool",
+      "picks": [],
+      "default": {
+        "state": {
+          "id": "minecraft:tnt"
+        }
+      }
+    },
+    {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:decorated_pot",
+      "picks": [],
+      "default": {
+        "state": {
+          "id": "minecraft:decorated_pot"
+        },
+        "lists": [
+          {
+            "key": "sherds",
+            "count": 4,
+            "values": [
+              {
+                "below": 0.05,
+                "value": "minecraft:archer_pottery_sherd"
+              },
+              {
+                "below": 0.1,
+                "value": "minecraft:miner_pottery_sherd"
+              },
+              {
+                "below": 0.15,
+                "value": "minecraft:prize_pottery_sherd"
+              },
+              {
+                "below": 0.2,
+                "value": "minecraft:skull_pottery_sherd"
+              }
+            ],
+            "default": "minecraft:brick"
+          }
+        ]
+      }
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "block": "minecraft:tinted_glass",
+            "predicate_type": "minecraft:block_match"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "id": "minecraft:sandstone"
+          }
+        }
+      ]
+    }
+  ]
+}
